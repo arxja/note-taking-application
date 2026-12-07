@@ -3,6 +3,10 @@
 A full-stack note taking web application with a React/TypeScript/Vite frontend and a Node.js/Express/TypeScript backend using MongoDB. Users can create, edit, archive, tag, search, and manage rich-text notes with authentication.
 
 ---
+>[!NOTE]
+>This is an **educational** and **experimental** artifact
+
+---
 
 ## 🚀 Getting Started
 
